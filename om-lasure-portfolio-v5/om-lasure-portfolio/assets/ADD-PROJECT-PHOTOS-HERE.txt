@@ -1,0 +1,1 @@
+Add your own project photos in this folder. Suggested filenames: smart-thi.jpg and smart-pole.jpg. Then follow README.md to replace the image placeholders in index.html.
